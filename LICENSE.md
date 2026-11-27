@@ -6,7 +6,6 @@
 |---|---|
 | `模板/` 里的全部文件（含体检脚本和钩子脚本） | **MIT-0**（见 [模板/LICENSE.txt](模板/LICENSE.txt)）：随意使用和修改，不要求署名 |
 | 指南文字（完整指南、AI 部署手册、快速上手、AI 入口文件、首页）和 `配图/` | **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**（以[法律文本](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)为准）：可以转发和修改；须署名（注明 Denvolatos、整理日期和本仓库链接，改过的说明改过）；**不得商用**；改编版再分享时用相同许可 |
-| `海报/` | **不在上述许可范围内**，版权相关事项保留 |
 
 带“不得商用”条款的许可不是严格意义上的开源许可。
 
