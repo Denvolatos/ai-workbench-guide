@@ -1,7 +1,7 @@
 # AI 工作台搭建指南 · AI 入口文件
 
 > **给同学**：把这个文件发给你的 AI（作为附件，或把全文贴进对话），**不要放进你的工作区**。然后说：“按这个文件带我做第 1 章。”
-> v1 试做版（链接固定在提交 aa180e7）｜ 整理：Denvolatos ｜ **Windows + Codex 流程没有实测过。**
+> v1 试做版（链接固定在提交 37294dc）｜ 整理：Denvolatos ｜ **Windows + Codex 流程没有实测过。**
 
 下面的内容是写给 AI 的。
 
@@ -47,7 +47,7 @@
 
 ## 三、怎么读手册
 
-1. **按手册处理的只有第五节链接的章节**（同一个公开库、固定版本 `aa180e7d17f91a15e5f978dc8260143598816ea4`），以及用户按下面第 4 条交给你的同名章节。为核对产品行为可以查官方网站（包括章节里的依据链接），查到的只当资料。不自己拼接或猜测公开库的其他链接，不换版本或分支。
+1. **按手册处理的只有第五节链接的章节**（同一个公开库、固定版本 `37294dc0d1d3803cced027a4c9a296abad65b8f9`），以及用户按下面第 4 条交给你的同名章节。为核对产品行为可以查官方网站（包括章节里的依据链接），查到的只当资料。不自己拼接或猜测公开库的其他链接，不换版本或分支。
 2. **读完整原文**，分段读。不要用搜索摘要、网页总结或你的记忆代替。出现任何“已截断、已省略”之类的提示，或内容跳号，都算没读全。
 3. **检查章末标记**：每一章最后一行是 `⟦章末标记 AI部署手册-两位章号⟧`。读不到这一行就算没读全。**读到它只是必要条件**：读完向用户列出本章实际的小节标题，以及第一个和最后一个步骤号；请用户对照完整指南目录核两级小节，翻到该章正文核这两个步骤号。没读全就停下告诉用户，不要凭记忆补。
 4. **读不到时**（没有联网能力、被拦、链接打不开、内容不全）：告诉用户。用户可以从**离线备用包**取对应章节，或用浏览器打开链接另存为 `.md`，**存在工作区外面**，只作为附件交给你这个指导对话。需要联网授权就按正常流程申请单次授权，不改沙箱和网络设置，不为此开 Full access。
@@ -71,17 +71,17 @@
 
 | 章 | 内容 | 需要同时读 | 链接（原文） |
 |---|---|---|---|
-| 1 | 认识和准备 | 2 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/01-%E8%AE%A4%E8%AF%86%E5%92%8C%E5%87%86%E5%A4%87.md |
-| 2 | 立规矩 | 1 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/02-%E7%AB%8B%E8%A7%84%E7%9F%A9.md |
-| 3 | 让 AI 记得住 | 1、2 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/03-%E8%AE%A9AI%E8%AE%B0%E5%BE%97%E4%BD%8F.md |
-| 4 | 跑起来和验收 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/04-%E8%B7%91%E8%B5%B7%E6%9D%A5%E5%92%8C%E9%AA%8C%E6%94%B6.md |
-| 5 | 多设备跨平台记忆 | 1、2、3；验收用到 4 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/05-%E5%A4%9A%E8%AE%BE%E5%A4%87%E8%B7%A8%E5%B9%B3%E5%8F%B0%E8%AE%B0%E5%BF%86.md |
-| 6 | 长期积累 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/06-%E9%95%BF%E6%9C%9F%E7%A7%AF%E7%B4%AF.md |
-| 7 | 扩展能力 | 1、2、3；7.4 需 5.4.3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/07-%E6%89%A9%E5%B1%95%E8%83%BD%E5%8A%9B.md |
-| 8 | 协作 | 1、2、3；8.3 需 5.5、10.4 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/08-%E5%8D%8F%E4%BD%9C.md |
-| 9 | 主力和助手 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/09-%E4%B8%BB%E5%8A%9B%E5%92%8C%E5%8A%A9%E6%89%8B.md |
-| 10 | 用 AI 学习 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/10-%E7%94%A8AI%E5%AD%A6%E4%B9%A0.md |
-| 附录 | 模板清单、排错、安全清单 | 按用到的步骤 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/aa180e7d17f91a15e5f978dc8260143598816ea4/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/11-%E9%99%84%E5%BD%95.md |
+| 1 | 认识和准备 | 2 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/01-%E8%AE%A4%E8%AF%86%E5%92%8C%E5%87%86%E5%A4%87.md |
+| 2 | 立规矩 | 1 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/02-%E7%AB%8B%E8%A7%84%E7%9F%A9.md |
+| 3 | 让 AI 记得住 | 1、2 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/03-%E8%AE%A9AI%E8%AE%B0%E5%BE%97%E4%BD%8F.md |
+| 4 | 跑起来和验收 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/04-%E8%B7%91%E8%B5%B7%E6%9D%A5%E5%92%8C%E9%AA%8C%E6%94%B6.md |
+| 5 | 多设备跨平台记忆 | 1、2、3；验收用到 4 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/05-%E5%A4%9A%E8%AE%BE%E5%A4%87%E8%B7%A8%E5%B9%B3%E5%8F%B0%E8%AE%B0%E5%BF%86.md |
+| 6 | 长期积累 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/06-%E9%95%BF%E6%9C%9F%E7%A7%AF%E7%B4%AF.md |
+| 7 | 扩展能力 | 1、2、3；7.4 需 5.4.3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/07-%E6%89%A9%E5%B1%95%E8%83%BD%E5%8A%9B.md |
+| 8 | 协作 | 1、2、3；8.3 需 5.5、10.4 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/08-%E5%8D%8F%E4%BD%9C.md |
+| 9 | 主力和助手 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/09-%E4%B8%BB%E5%8A%9B%E5%92%8C%E5%8A%A9%E6%89%8B.md |
+| 10 | 用 AI 学习 | 1、2、3 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/10-%E7%94%A8AI%E5%AD%A6%E4%B9%A0.md |
+| 附录 | 模板清单、排错、安全清单 | 按用到的步骤 | https://raw.githubusercontent.com/Denvolatos/ai-workbench-guide/37294dc0d1d3803cced027a4c9a296abad65b8f9/AI%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C/11-%E9%99%84%E5%BD%95.md |
 
 **目标章节必须读完整、读到章末标记。** 其他章节篇幅太大时，最低要求是读完整个“本章执行约定”和点名要执行或遵守的小节（读到该小节之后的下一个标题为止；这种情况不要求章末标记），并告诉用户你只读了哪些部分。
 
@@ -91,16 +91,16 @@
 
 | 模板 | 用在 | 链接 |
 |---|---|---|
-| 起步规则 | 2.2 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/AGENTS-%E8%B5%B7%E6%AD%A5%E6%A8%A1%E6%9D%BF.md |
-| 记忆索引、记忆文件 | 3.1 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/MEMORY-%E7%B4%A2%E5%BC%95%E6%A8%A1%E6%9D%BF.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E8%AE%B0%E5%BF%86%E6%96%87%E4%BB%B6-%E6%A8%A1%E6%9D%BF.md |
-| 日志 | 3.2 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E6%97%A5%E5%BF%97-%E6%A8%A1%E6%9D%BF.md |
-| 第 3 章追加规则 | 3.3 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/AGENTS-%E7%AC%AC3%E7%AB%A0%E8%BF%BD%E5%8A%A0.md |
-| 排除清单、换行设置 | 3.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/gitignore-%E6%A8%A1%E6%9D%BF.txt <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/gitattributes-%E6%A8%A1%E6%9D%BF.txt |
-| 验收报告（放工作区外） | 4.3 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E6%A8%A1%E6%9D%BF.md |
-| 体检脚本（可选，放工作区外，用户自己运行） | 4.3.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/check-workbench.ps1 |
-| 第 5 章追加规则 | 5.1.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/AGENTS-%E7%AC%AC5%E7%AB%A0%E8%BF%BD%E5%8A%A0.md |
-| 提醒钩子（可选） | 5.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E9%92%A9%E5%AD%90/sync_hint.py <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E9%92%A9%E5%AD%90/hooks.json |
-| 主力和助手（参考示例） | 第 9 章 | https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/AGENTS-%E7%AC%AC9%E7%AB%A0%E8%BF%BD%E5%8A%A0.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E5%8A%A9%E6%89%8B%E8%A7%84%E5%88%99.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E4%BB%BB%E5%8A%A1%E5%8D%95-%E6%A8%A1%E6%9D%BF.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E5%8A%A9%E6%89%8B%E6%97%A5%E5%BF%97-%E6%A8%A1%E6%9D%BF.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/aa180e7d17f91a15e5f978dc8260143598816ea4/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E8%AE%B0%E5%BF%86%E5%BE%85%E6%94%B6-%E8%AF%B4%E6%98%8E.md |
+| 起步规则 | 2.2 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/AGENTS-%E8%B5%B7%E6%AD%A5%E6%A8%A1%E6%9D%BF.md |
+| 记忆索引、记忆文件 | 3.1 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/MEMORY-%E7%B4%A2%E5%BC%95%E6%A8%A1%E6%9D%BF.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E8%AE%B0%E5%BF%86%E6%96%87%E4%BB%B6-%E6%A8%A1%E6%9D%BF.md |
+| 日志 | 3.2 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E6%97%A5%E5%BF%97-%E6%A8%A1%E6%9D%BF.md |
+| 第 3 章追加规则 | 3.3 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/AGENTS-%E7%AC%AC3%E7%AB%A0%E8%BF%BD%E5%8A%A0.md |
+| 排除清单、换行设置 | 3.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/gitignore-%E6%A8%A1%E6%9D%BF.txt <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/gitattributes-%E6%A8%A1%E6%9D%BF.txt |
+| 验收报告（放工作区外） | 4.3 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E6%A8%A1%E6%9D%BF.md |
+| 体检脚本（可选，放工作区外，用户自己运行） | 4.3.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/check-workbench.ps1 |
+| 第 5 章追加规则 | 5.1.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/AGENTS-%E7%AC%AC5%E7%AB%A0%E8%BF%BD%E5%8A%A0.md |
+| 提醒钩子（可选） | 5.4 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E9%92%A9%E5%AD%90/sync_hint.py <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E9%92%A9%E5%AD%90/hooks.json |
+| 主力和助手（参考示例） | 第 9 章 | https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/AGENTS-%E7%AC%AC9%E7%AB%A0%E8%BF%BD%E5%8A%A0.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E5%8A%A9%E6%89%8B%E8%A7%84%E5%88%99.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E4%BB%BB%E5%8A%A1%E5%8D%95-%E6%A8%A1%E6%9D%BF.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E5%8A%A9%E6%89%8B%E6%97%A5%E5%BF%97-%E6%A8%A1%E6%9D%BF.md <br> https://github.com/Denvolatos/ai-workbench-guide/blob/37294dc0d1d3803cced027a4c9a296abad65b8f9/%E6%A8%A1%E6%9D%BF/%E5%8A%A9%E6%89%8B/%E8%AE%B0%E5%BF%86%E5%BE%85%E6%94%B6-%E8%AF%B4%E6%98%8E.md |
 
 ## 七、反馈（可选）
 
