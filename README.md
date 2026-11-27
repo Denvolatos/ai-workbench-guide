@@ -4,7 +4,7 @@
 
 AI 助手通常不能可靠地记住以往对话的内容。本指南的办法是：**把工作规则、需要记住的信息和工作进度保存为你自己的文件**，让 AI 每次开始工作时读取。
 
-📖 [在线阅读](https://denvolatos.github.io/ai-workbench-guide/) ｜ ⬇️ [下载全部文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip) ｜ 💬 [提交反馈](https://github.com/Denvolatos/ai-workbench-guide/issues)
+📖 [在线阅读](https://denvolatos.github.io/ai-workbench-guide/) ｜ ⬇️ [下载全部文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-All-v1.zip) ｜ 💬 [提交反馈](https://github.com/Denvolatos/ai-workbench-guide/issues)
 
 > ⚠️ **使用前请注意：** Windows 与 Codex 相关内容依据官方文档编写，**尚未经过实机测试**。如实际界面或结果与指南不符，请停止操作。开始前请备份重要文件。本指南为个人整理，并非任何公司的官方文档。
 
@@ -31,7 +31,7 @@ AI 助手通常不能可靠地记住以往对话的内容。本指南的办法�
 - 在让 AI 读取任何文件之前，设置数据训练开关。方法见[完整指南](完整指南/02-立规矩.md) 2.3.4。
 - 将权限设为 **Ask for approval**，不要使用 Full access。
 
-**第 2 步：[下载全部文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip)并解压。** 解压后的文件夹应放在工作区之外，例如“下载”文件夹。
+**第 2 步：[下载全部文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-All-v1.zip)并解压。** 解压后的文件夹应放在工作区之外，例如“下载”文件夹。
 
 **第 3 步：** 在 Codex 中打开一个新建的空文件夹，并开始一个新对话。
 
@@ -71,15 +71,15 @@ AI 助手通常不能可靠地记住以往对话的内容。本指南的办法�
 
 | 文件 | 内容与用途 |
 |---|---|
-| [**全部文件（压缩包）**](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip) | 包含快速上手、完整指南、AI 入口文件和离线备用包 |
-| [快速上手（PDF）](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/quick-start.pdf) | 整体流程简介，建议首先阅读 |
-| [完整指南（PDF）](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/full-guide.pdf) | 详细说明，可按章节编号查阅 |
-| [AI 入口文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-entry.md) | 发送给 AI，用于引导配置 |
-| [离线备用包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/offline-pack.zip) | AI 无法读取公开仓库时使用 |
-| [模板包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/templates.zip) | 仅包含模板和脚本 |
-| [体检脚本](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/check-workbench.ps1) | 检查配置是否完整（可选） |
+| [**全部文件（压缩包）**](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-All-v1.zip) | 包含快速上手、完整指南、AI 入口文件和离线备用包 |
+| [快速上手（PDF）](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-QuickStart-v1.pdf) | 整体流程简介，建议首先阅读 |
+| [完整指南（PDF）](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-FullGuide-v1.pdf) | 详细说明，可按章节编号查阅 |
+| [AI 入口文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-AI-Entry-v1.md) | 发送给 AI，用于引导配置 |
+| [离线备用包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-OfflinePack-v1.zip) | AI 无法读取公开仓库时使用 |
+| [模板包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-Templates-v1.zip) | 仅包含模板和脚本 |
+| [体检脚本](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/AI-Workbench-HealthCheck-v1.ps1) | 检查配置是否完整（可选） |
 
-单独下载的文件使用英文文件名，内容与全部文件压缩包中的对应文件相同。除按步骤复制的模板外，下载的文件都应放在工作区之外。
+单独下载的文件使用英文文件名，内容与全部文件压缩包中的对应文件相同。单独下载的体检脚本名为 `AI-Workbench-HealthCheck-v1.ps1`，运行指南中的命令时请相应替换文件名。除按步骤复制的模板外，下载的文件都应放在工作区之外。
 
 ## 反馈
 

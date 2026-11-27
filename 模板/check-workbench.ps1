@@ -115,7 +115,7 @@ if (Test-Path -LiteralPath $agents -PathType Leaf) {
 }
 
 # ---------- 5. 指南文件不应在工作区里 ----------
-$guideNames = '^(AI入口文件.*\.(md|txt)|离线备用包.*|快速上手(-源)?( \(\d+\))?\.(md|pdf)|完整指南( \(\d+\))?(\.pdf)?|check-workbench.*\.(ps1|txt)|AI部署手册.*|(0[1-9]|1[01])-(认识和准备|立规矩|让AI记得住|跑起来和验收|多设备跨平台记忆|长期积累|扩展能力|协作|主力和助手|用AI学习|附录)( \(\d+\))?\.(md|txt))$'
+$guideNames = '^(AI-Workbench-(All|QuickStart|FullGuide|AI-Entry|OfflinePack|Templates|HealthCheck)-v\d.*|AI入口文件.*\.(md|txt)|离线备用包.*|快速上手(-源)?( \(\d+\))?\.(md|pdf)|完整指南( \(\d+\))?(\.pdf)?|check-workbench.*\.(ps1|txt)|AI部署手册.*|(0[1-9]|1[01])-(认识和准备|立规矩|让AI记得住|跑起来和验收|多设备跨平台记忆|长期积累|扩展能力|协作|主力和助手|用AI学习|附录)( \(\d+\))?\.(md|txt))$'
 $found = @(Get-ChildItem -LiteralPath $Workspace -Recurse -Depth 3 -Force -ErrorAction SilentlyContinue |
     Where-Object { $_.Name -match $guideNames -and $_.FullName -notmatch '[\\/]\.git[\\/]' })
 if ($found.Count -eq 0) { Pass '指南文件位置' '查了往下几层，没发现指南文件（更深的文件夹和改过名的查不到）' }
