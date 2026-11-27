@@ -1,72 +1,94 @@
 # AI 工作台搭建指南
 
-**把要让 AI 记住和遵守的事，写成你自己的文件。** 照着配好以后，新开一个对话可以接着上次的进度做。给大学生的一份起步包，以 Windows + Codex 为主。
+本指南帮助大学生为 AI 编程助手搭建一套固定的工作环境。主要适用于 Windows 上的 Codex。
 
-📖 [网页版](https://denvolatos.github.io/ai-workbench-guide/) ｜ ⬇️ [下载全套](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip) ｜ 💬 [反馈](https://github.com/Denvolatos/ai-workbench-guide/issues)
+AI 助手通常不能可靠地记住以往对话的内容。本指南的办法是：**把工作规则、需要记住的信息和工作进度保存为你自己的文件**，让 AI 每次开始工作时读取。
 
-> ⚠️ Windows + Codex 部分依据官方文档编写，**还没有实测过**。看到的和这里写的不一样时，停下来。动手前先备份。个人整理，**不是任何公司的官方文档**。
+📖 [在线阅读](https://denvolatos.github.io/ai-workbench-guide/) ｜ ⬇️ [下载全部文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip) ｜ 💬 [提交反馈](https://github.com/Denvolatos/ai-workbench-guide/issues)
 
-## ⬇️ 下载
+> ⚠️ **使用前请注意：** Windows 与 Codex 相关内容依据官方文档编写，**尚未经过实机测试**。如实际界面或结果与指南不符，请停止操作。开始前请备份重要文件。本指南为个人整理，并非任何公司的官方文档。
 
-| 想要什么 | 下载 |
+## 完成配置后可以实现什么
+
+| 功能 | 说明 |
 |---|---|
-| **全套**（不知道下哪个就下这个） | [全套压缩包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip) |
-| 先看看是什么、怎么开始 | [快速上手 PDF](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/quick-start.pdf) |
-| 按小节查 | [完整指南 PDF](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/full-guide.pdf) |
-| 发给 AI，让它带着你配 | [AI 入口文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-entry.md) |
-| AI 读不到公开库时用 | [离线备用包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/offline-pack.zip) |
-| 只要模板 | [模板包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/templates.zip) |
-| 只要体检脚本（可选） | [check-workbench.ps1](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/check-workbench.ps1)，用法见完整指南 4.3.4 |
+| 延续工作进度 | 对话开始时输入“开工”，AI 读取记录并说明上次进度；结束时输入“收工”，AI 记录本次进度 |
+| 保存长期信息 | 个人习惯、纠正过的错误和项目约定保存在记忆文件中 |
+| 备份工作内容 | 工作区备份到你个人的 GitHub **私有**仓库 |
+| 控制重要操作 | 要求 AI 在删除、改写、提交和推送前征得同意。该要求依靠规则文件和你的审核，**软件本身不保证 AI 一定遵守** |
 
-单独下载的文件名是英文的，内容和全套里的一样。**下载的东西都放在工作区外面**（模板按步骤复制除外）。
+“工作区”指专门交给 AI 使用的一个文件夹。
 
-## 🚀 什么都不会？让你的 AI 带着你配
+## 开始使用
 
-**先自己做三件事：** 装好 Codex 并登录（密码和验证码自己输）；在让 AI 读任何文件之前，决定[数据训练开关](完整指南/02-立规矩.md)怎么设（2.3.4）；权限选 **Ask for approval**，不要开 Full access。
+两种方式任选一种。没有相关经验的读者建议使用方式一。
 
-1. [下载全套](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip)，**自己解压**，放在“下载”文件夹这类地方。它以后也**不要放进你的工作区**。
-2. 在 Codex 里新建一个空文件夹并打开它，开一个新对话。
-3. 把下面这段话发给 AI，【】换成解压出来的文件夹的完整路径：
+### 🚀 方式一：由 AI 引导配置（适合零基础）
+
+**第 1 步：完成以下准备。这些操作必须由你本人完成。**
+
+- 安装 Codex 并登录。密码和验证码只在登录页面输入，不要发给 AI。
+- 在让 AI 读取任何文件之前，设置数据训练开关。方法见[完整指南](完整指南/02-立规矩.md) 2.3.4。
+- 将权限设为 **Ask for approval**，不要使用 Full access。
+
+**第 2 步：[下载全部文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip)并解压。** 解压后的文件夹应放在工作区之外，例如“下载”文件夹。
+
+**第 3 步：** 在 Codex 中打开一个新建的空文件夹，并开始一个新对话。
+
+**第 4 步：** 发送下面这段话，并将【】替换为解压后文件夹的完整路径。
 
 ```text
-我下载了“AI 工作台搭建指南”，解压在【文件夹完整路径】。我是新手，请带我配置。
-先只读里面的 AI入口文件.md，按它的规则做。公开库的章节读不到时，从 离线备用包 文件夹里只取当前要用的内容。两份 PDF 是给我看的，你不用读。
-一次只做一节，用大白话讲清要做什么、会改什么；需要我同意或要我自己操作的地方，停下等我。不要把这个下载文件夹移动或复制进工作区。
+我已下载“AI 工作台搭建指南”，解压位置是【文件夹完整路径】。我没有相关经验，请引导我完成配置。
+请先只阅读其中的 AI入口文件.md，并按照它的规则执行。无法读取公开仓库中的章节时，只从“离线备用包”文件夹读取当前需要的内容。两份 PDF 供我阅读，你不需要读取。
+每次只进行一个小节，用通俗的语言说明要做什么、会修改什么。需要我同意或需要我亲自操作时，请停下来等待。不要把下载的文件夹移动或复制到工作区。
 ```
 
-4. 它读不到那个文件夹时：把 `AI入口文件.md` 作为附件发给它；它再要哪一章，就从 `离线备用包` 里挑那一章发给它。
+**如果 AI 无法读取该文件夹：** 将 `AI入口文件.md` 作为附件发送给它；之后按它的要求，从“离线备用包”中选取相应章节发送。
 
-**AI 是带着你做，不是替你全部做完。** 安装、登录、各种开关和每一次确认，仍然要你来。遇到看不懂的授权框，先拒绝，让它解释。这套带法还没有在 Codex 上实际试过。
+**需要了解：** AI 负责讲解和执行经你同意的步骤，**不能代替你完成全部配置**。软件安装中的确认、账号登录、各项开关和每一次授权仍由你决定。遇到不理解的授权请求，应先拒绝，并要求 AI 解释。**本方式尚未在 Codex 上实际测试。**
 
-## 配好以后能做什么
+### 📘 方式二：阅读指南后自行配置
 
-- **接得上：** 说“开工”，AI 读你的记录，告诉你上次停在哪里；说“收工”，它记下进度。
-- **记得住：** 你的习惯、纠正过的错误、项目约定，都写在你自己的文件里。
-- **有备份：** 工作区备份到你的 GitHub **私有**仓库。
-- **有分寸：** 删除、改写、提交和推送先经你确认。这些主要靠写给 AI 的规则和你自己把关，**不是软件保证**。
+1. 阅读[快速上手](快速上手.md)，了解整体流程。
+2. 按顺序完成第 1 至第 4 章。**第 4 章中标有 🔒 的三项安全测试全部通过之前，不要让 AI 处理重要文件。**
+3. 日常使用时，以“开工”开始，以“收工”结束。
+4. 如需检查配置是否完整，可运行体检脚本（[第 4 章](完整指南/04-跑起来和验收.md) 4.3.4）。该脚本为可选项，尚未在 Windows 上运行过，也不能代替验收测试。
+5. 遇到问题时先停止操作，记录报错信息，再查阅[附录](完整指南/11-附录.md)。
 
-## 内容一览
+## 内容目录
 
 | 部分 | 章节 |
 |---|---|
-| 入门（按顺序做） | [1 认识和准备](完整指南/01-认识和准备.md) · [2 立规矩](完整指南/02-立规矩.md) · [3 让 AI 记得住](完整指南/03-让AI记得住.md) · [4 跑起来和验收](完整指南/04-跑起来和验收.md) |
-| 进阶（按需选读） | [5 多设备跨平台记忆](完整指南/05-多设备跨平台记忆.md) · [6 长期积累](完整指南/06-长期积累.md) · [7 扩展能力](完整指南/07-扩展能力.md) · [8 协作](完整指南/08-协作.md) · [9 主力和助手](完整指南/09-主力和助手.md) |
-| 专题和附录 | [10 用 AI 学习](完整指南/10-用AI学习.md) · [附录：模板、排错、安全清单](完整指南/11-附录.md) |
+| 入门（必读，按顺序完成） | [1 认识和准备](完整指南/01-认识和准备.md) · [2 立规矩](完整指南/02-立规矩.md) · [3 让 AI 记得住](完整指南/03-让AI记得住.md) · [4 跑起来和验收](完整指南/04-跑起来和验收.md) |
+| 进阶（按需阅读） | [5 多设备跨平台记忆](完整指南/05-多设备跨平台记忆.md) · [6 长期积累](完整指南/06-长期积累.md) · [7 扩展能力](完整指南/07-扩展能力.md) · [8 协作](完整指南/08-协作.md) · [9 主力和助手](完整指南/09-主力和助手.md) |
+| 专题与附录 | [10 用 AI 学习](完整指南/10-用AI学习.md) · [附录：模板、排错与安全清单](完整指南/11-附录.md) |
 
-## 使用指南：想自己看懂
+仓库中的 `完整指南/` 供读者阅读，`AI部署手册/` 供 AI 读取，两者章节编号一致。
 
-1. 先看 **[快速上手](快速上手.md)**（几页）。
-2. 照第 1–4 章做完入门。**第 4 章带 🔒 的三项安全测试全部通过之前，不要让 AI 处理重要文件。**
-3. 日常就两句话：开始时说“开工”，结束时说“收工”。
-4. 想知道配置齐不齐：运行[体检脚本](完整指南/04-跑起来和验收.md)（4.3.4，可选，未在 Windows 实测；它不能代替验收测试）。
-5. 出问题先停下，记下报错（先打码），查[附录](完整指南/11-附录.md)。
+## 下载
 
-**下载包里有什么：** 快速上手和完整指南（PDF，给你看）、AI 入口文件（给 AI）、离线备用包（部署手册和模板，AI 读不到公开库时用）。仓库里的 `AI部署手册/` 是给 AI 看的，章节编号和完整指南一样。
+不确定需要哪些文件时，请下载全部文件。
+
+| 文件 | 内容与用途 |
+|---|---|
+| [**全部文件（压缩包）**](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-workbench-guide-v1.zip) | 包含快速上手、完整指南、AI 入口文件和离线备用包 |
+| [快速上手（PDF）](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/quick-start.pdf) | 整体流程简介，建议首先阅读 |
+| [完整指南（PDF）](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/full-guide.pdf) | 详细说明，可按章节编号查阅 |
+| [AI 入口文件](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/ai-entry.md) | 发送给 AI，用于引导配置 |
+| [离线备用包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/offline-pack.zip) | AI 无法读取公开仓库时使用 |
+| [模板包](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/templates.zip) | 仅包含模板和脚本 |
+| [体检脚本](https://github.com/Denvolatos/ai-workbench-guide/releases/latest/download/check-workbench.ps1) | 检查配置是否完整（可选） |
+
+单独下载的文件使用英文文件名，内容与全部文件压缩包中的对应文件相同。除按步骤复制的模板外，下载的文件都应放在工作区之外。
 
 ## 反馈
 
-到 [Issues](https://github.com/Denvolatos/ai-workbench-guide/issues) 提。⚠️ **Issues 是公开的**：别贴姓名、邮箱、学号、本机路径、密钥、记忆内容，或带这些信息的截图。
+请通过 [GitHub Issues](https://github.com/Denvolatos/ai-workbench-guide/issues) 提交问题或建议。⚠️ **Issues 页面公开可见。** 请勿发布姓名、邮箱、学号、本机路径、密钥或记忆内容，也不要发布包含这些信息的截图。
 
-## 版权与许可
+## 许可与声明
 
-指南文字和配图：**CC BY-NC-SA 4.0**（可转发、修改，须署名，不得商用，相同方式共享）。模板和脚本：**MIT-0**（随意用，不要求署名）。与 OpenAI、Anthropic、Google、GitHub 等没有隶属或官方合作关系；部分图片由 AI 工具辅助制作；内容按现状提供。详见 [版权与许可](LICENSE.md)。整理：Denvolatos。
+- 指南文字和配图采用 **CC BY-NC-SA 4.0**：可以转发和修改，须署名，不得用于商业用途，改编版须以相同许可分享。
+- 模板和脚本采用 **MIT-0**：可以自由使用和修改，无需署名。
+- 本指南与 OpenAI、Anthropic、Google、GitHub 等公司没有隶属或官方合作关系。部分图片由 AI 工具辅助制作。内容按现状提供，不保证正确或适用。
+
+完整条款见[版权与许可](LICENSE.md)。整理：Denvolatos。
