@@ -1,0 +1,18 @@
+# 用法：内容复制到工作区最外层名为 .gitattributes 的文件里
+# 文本文件统一用 LF 换行，多系统之间不会因为换行符出现大量“假改动”
+* text=auto eol=lf
+
+# Windows 批处理脚本需要保留 Windows 换行
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 这些是二进制文件，不要做换行转换
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.zip binary

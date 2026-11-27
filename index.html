@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 工作台搭建指南</title>
+<meta name="description" content="个人整理的 AI 工作台搭建指南">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css" integrity="sha256-H43c3hD+HZ86tg3oRp7Sb5sJcW+4grIl1mbU9ig43i4=" crossorigin="anonymous">
+<style>
+:root { --theme-color: #1971c2; --blue-d: #145a9c; --blue-bg: #eef6fd; --line: #d5dae0; --ink: #212529; }
+body, input { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; color: var(--ink); }
+body { background: #fff; }
+a { color: var(--blue-d); }
+/* 正文 */
+.markdown-section { max-width: 860px; padding: 32px 24px 56px; }
+.markdown-section p, .markdown-section li { line-height: 1.8; overflow-wrap: break-word; }
+.markdown-section p, .markdown-section ul, .markdown-section ol { word-spacing: normal; }
+.markdown-section strong { color: #111; font-weight: 600; }
+.markdown-section a { font-weight: 500; text-decoration: none; }
+.markdown-section a:hover { text-decoration: underline; }
+.markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4 { color: var(--ink); font-weight: 600; line-height: 1.4; }
+.markdown-section h1 { font-size: 1.85rem; padding-bottom: .5rem; border-bottom: 3px solid var(--theme-color); margin: 0 0 1.4rem; }
+.markdown-section h2 { font-size: 1.4rem; margin: 2.6rem 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); }
+.markdown-section h3 { font-size: 1.15rem; margin: 2rem 0 .8rem; padding-left: .6rem; border-left: 4px solid var(--theme-color); }
+.markdown-section h4 { font-size: 1rem; margin: 1.5rem 0 .6rem; color: #0b7285; }
+.markdown-section blockquote { margin: 1.2em 0; padding: .2em 1.1em; background: var(--blue-bg); border-left: 4px solid var(--theme-color); border-radius: 0 4px 4px 0; color: var(--ink); font-weight: 400; }
+.markdown-section blockquote p { font-weight: 400; }
+.markdown-section code { background: #eef0f3; color: #343a40; overflow-wrap: anywhere; white-space: pre-wrap; }
+.markdown-section pre { background: #f6f8fa; border: 1px solid var(--line); border-left: 3px solid #868e96; border-radius: 4px; padding: 0 1.1em; }
+.markdown-section pre > code { background: transparent; padding: 1em 0; margin: 0; white-space: pre-wrap; }
+/* 表格：宽表在自己的框里横向滚动 */
+.markdown-section table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; font-size: .92rem; line-height: 1.65; }
+.markdown-section th, .markdown-section td { border: 1px solid var(--line); padding: .45em .75em; vertical-align: top; text-align: left; }
+.markdown-section th { background: #e3effa; font-weight: 600; border-top: 2px solid var(--theme-color); }
+.markdown-section tr:nth-child(2n) { background: #f7f9fb; }
+.markdown-section img { display: block; margin: 1.4em auto; max-width: 100%; max-height: 80vh; border: 1px solid #dde2e7; border-radius: 8px; }
+/* 清单勾选框 */
+.markdown-section li.task-list-item { list-style: none; }
+.markdown-section .task-list-item input { -webkit-appearance: none; appearance: none; width: 1em; height: 1em; border: 1.5px solid #343a40; border-radius: 3px; background: #fff; margin: 0 .6em 0 -1.4em; vertical-align: -.12em; }
+.markdown-section .task-list-item input:checked { background: var(--theme-color); box-shadow: inset 0 0 0 2px #fff; }
+/* 侧栏和搜索 */
+.sidebar { background: #f7f9fb; border-right: 1px solid var(--line); padding-top: 24px; }
+.sidebar > h1 { font-size: 1.05rem; font-weight: 600; margin: 0 16px 12px; }
+.sidebar ul li { margin: 2px 0; }
+.sidebar ul li a { line-height: 1.5; padding: 5px 8px; border-radius: 4px; white-space: normal; overflow: visible; }
+.sidebar ul li a:hover { background: #e9eff5; text-decoration: none; }
+.sidebar ul li.active > a { background: var(--blue-bg); color: var(--blue-d); font-weight: 600; border-right: 3px solid var(--theme-color); }
+.sidebar .search { border-bottom-color: var(--line); }
+/* 手机 */
+@media (max-width: 768px) {
+  .markdown-section { padding: 20px 16px 48px; font-size: 15px; }
+  .markdown-section h1 { font-size: 1.5rem; }
+  .markdown-section h2 { font-size: 1.22rem; }
+  .markdown-section h3 { font-size: 1.07rem; }
+  .markdown-section ul, .markdown-section ol { padding-left: 1.3rem; }
+  .markdown-section th, .markdown-section td { padding: .35em .5em; min-width: 5.5em; }
+  .markdown-section img { max-height: none; }
+  .sidebar-toggle { width: auto; padding: 9px 10px; left: 8px; bottom: 8px; background: rgba(255,255,255,.95); border: 1px solid var(--line); border-radius: 6px; }
+}
+/* 打印网页时不带侧栏 */
+@media print { .sidebar, .sidebar-toggle { display: none; } .content { position: static; left: 0; } }
+</style>
+</head>
+<body>
+<div id="app">正在加载…（打不开时直接看仓库里的 Markdown 文件）</div>
+<script>
+window.$docsify = {
+  name: 'AI 工作台搭建指南', loadSidebar: true, relativePath: true, subMaxLevel: 2, auto2top: true, markdown: { breaks: true },
+  alias: { '/.*/_sidebar.md': '/_sidebar.md' },
+  search: { placeholder: '搜索', noData: '没找到', depth: 3 }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js" integrity="sha256-kSP4CNP2rXNrSo+ZlEphH4fF1PkygDAIClwCntX0UKU=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/plugins/search.min.js" integrity="sha256-qyB5Lcad/ZzbGUefcW9pphnld97EUnORlncBNN1x8pc=" crossorigin="anonymous"></script>
+</body>
+</html>

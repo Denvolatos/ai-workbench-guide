@@ -1,0 +1,52 @@
+# 用法：内容复制到工作区最外层名为 .gitignore 的文件里（文件名就是 .gitignore，没有别的后缀）
+
+# 临时文件夹
+临时/
+
+# 密钥和登录凭据（这只能按文件名挡，写在别的文件内容里的密钥挡不住）
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa*
+id_ed25519*
+id_ecdsa*
+auth.json
+.credentials.json
+credentials.json
+token.json
+.git-credentials
+.netrc
+
+# AI 工具的聊天记录和沙箱机密（万一被复制进来）
+history.jsonl
+.sandbox-secrets/
+# 下面三项开头的 / 表示只排除工作区最外层的同名文件夹，子文件夹里的同名目录（例如网站代码里的 sessions）照常备份；
+# 反过来，复制到子文件夹里的聊天记录它挡不住。最外层有你自己的同名文件夹时，删掉对应这一行。
+/sessions/
+/archived_sessions/
+/memories*/
+
+# 本机设置（里面可能有密钥）
+# 注意：写在这里的文件不会被备份。如果你的代码作业里有普通的 config.json、
+# 或有 Keynote 的 .key 文件需要备份，让 AI 帮你改成只排除具体路径。
+# 压缩包里面的内容这份清单查不到。
+config.json
+config.toml
+*.config.toml
+
+# 系统和软件生成的临时文件
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 安装包
+*.exe
+*.msi
+*.dmg
