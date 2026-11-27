@@ -26,7 +26,7 @@
 ## 怎么用
 
 1. 先看 **[快速上手](快速上手.md)**，遇到问题查 **[完整指南](完整指南/01-认识和准备.md)**。
-2. 把 [AI 入口文件](https://github.com/Denvolatos/ai-workbench-guide/blob/v1/AI%E5%85%A5%E5%8F%A3%E6%96%87%E4%BB%B6.md) 下载下来发给你的 AI，**不要放进工作区**。
+2. 把 [AI 入口文件](https://github.com/Denvolatos/ai-workbench-guide/blob/81132f73befb6bf6c275a9731582839cf00cbe00/AI%E5%85%A5%E5%8F%A3%E6%96%87%E4%BB%B6.md) 下载下来发给你的 AI，**不要放进工作区**。
 3. 模板在 `模板/`，用到哪个下载哪个。
 
 ## 反馈
